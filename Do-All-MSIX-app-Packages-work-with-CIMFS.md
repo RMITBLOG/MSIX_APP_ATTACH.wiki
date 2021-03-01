@@ -10,7 +10,7 @@ I have created a video to show the application working when running natively as 
 
 I used AppCURE studio for smoke testing the App attach packages. 
 
-[AppCURE](https://www.appcure.io)
+Read more on appCURE Here: [AppCURE](https://www.appcure.io)
 
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/CIMFS%20fail.gif?raw=true)
 ***
