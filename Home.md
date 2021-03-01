@@ -1,5 +1,7 @@
 # Welcome to the MSIX_APP_ATTACH wiki!
 
+This is a community resource and I will add to it when I get the chance to do so. 
+
 
 ***
 ## Creating MSIX Images
@@ -23,4 +25,4 @@
 
 ![](https://ryanmangansitblog.files.wordpress.com/2018/10/cropped-blog-logo-template.png?w=236&h=184)
 
-This is a community resource and I will add to it when I get the chance to do so. 
+
