@@ -8,3 +8,5 @@ It is best practice to create a folder before you generate the Cim image. This i
 
 To avoid this always create a folder for each CIM image you create. 
 
+To create a CIM image refer to the following link: [Create a CIM image.](https://github.com/RMITBLOG/MSIX_APP_ATTACH/wiki/Getting-started-with-MSIXAACT)
+
