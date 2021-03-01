@@ -10,6 +10,8 @@ To get started with mounting a CIMFS Cim image, simply select the cim from the f
 
 You will note that there is a checkbox for mount volume guid only. If want a drive letter, ensure that the check box remains unticked. 
 
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/unmounting%20cims.gif)
+
 To dismount the cim image, all you need to do is click dismount. If You mount a number of cims. You will need to use the PowerShell Module I created [get-mountpoints](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/CIMFS%20Powershell%20Module/get-mountpoints.msi) using the cmdlet get-cims to list all the mounted CIMFS images.
 
 You would then copy all the volume guids one by one into the text box labelled mounted cim guid, and click dismount on each. This will dismount each mounted cim.
