@@ -10,4 +10,4 @@ Once installed you will see the shortcut on the Desktop called "MSIXAACT" and in
 
 Run the app which will require admin permissions.
 
-[Home ](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/20210228-Screenshot-852-Ryan.jpg?raw=true)
+[https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/20210228-Screenshot-852-Ryan.jpg?raw=true]
