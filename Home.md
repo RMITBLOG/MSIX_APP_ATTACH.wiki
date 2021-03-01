@@ -2,7 +2,7 @@
 
 
 ***
-
+## Creating MSIX Images
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/quickstart.gif)
 
 
@@ -10,6 +10,15 @@
 
 ***
 
+## Staging and Registering CIMFS cim images
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/testing%20cim%20using%20powershell..gif)
+
+
+
+
+
+***
 
 
 ![](https://ryanmangansitblog.files.wordpress.com/2018/10/cropped-blog-logo-template.png?w=236&h=184)
