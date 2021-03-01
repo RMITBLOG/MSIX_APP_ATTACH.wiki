@@ -10,6 +10,8 @@ It is best practice to create a folder before you generate the Cim image. This i
 
 To avoid this always create a folder for each CIM image you create. 
 
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/Create%20Cim.gif?raw=true)
+
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/create%20CIMFS.mp4)
 
 To create a CIM image refer to the following link: [Create a CIM image.](https://github.com/RMITBLOG/MSIX_APP_ATTACH/wiki/Getting-started-with-MSIXAACT)
