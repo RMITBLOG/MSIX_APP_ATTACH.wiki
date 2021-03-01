@@ -10,3 +10,4 @@ To avoid this always create a folder for each CIM image you create.
 
 To create a CIM image refer to the following link: [Create a CIM image.](https://github.com/RMITBLOG/MSIX_APP_ATTACH/wiki/Getting-started-with-MSIXAACT)
 
+![](https://camo.githubusercontent.com/634f197a19af095e14572626906456d341dc4c90bd4d208e4e7bc1628155d88f/68747470733a2f2f7279616e6d616e67616e736974626c6f672e66696c65732e776f726470726573732e636f6d2f323031382f31302f63726f707065642d626c6f672d6c6f676f2d74656d706c6174652e706e673f773d32333626683d313834)
