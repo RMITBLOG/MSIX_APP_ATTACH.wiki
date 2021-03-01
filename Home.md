@@ -4,7 +4,7 @@ This is a community resource and I will add to it when I get the chance to do so
 
 
 ***
-## Creating MSIX Images
+## Creating MSIX Images using the MSIXAACT (community tool).
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/quickstart.gif)
 
 
@@ -12,7 +12,7 @@ This is a community resource and I will add to it when I get the chance to do so
 
 ***
 
-## Staging and Registering CIMFS cim images
+## Staging and Registering CIMFS cim images (community tool).
 
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/testing%20cim%20using%20powershell..gif)
 
