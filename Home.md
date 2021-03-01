@@ -1,6 +1,14 @@
-Welcome to the MSIX_APP_ATTACH wiki!
+# Welcome to the MSIX_APP_ATTACH wiki!
 
 
+***
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/quickstart.gif)
+
+
+
+
+***
 
 
 
