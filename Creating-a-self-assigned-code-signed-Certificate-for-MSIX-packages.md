@@ -7,6 +7,9 @@ You can convert to PFX using the following Powershell Script
 $password = ConvertTo-SecureString -String <Your Password> -Force -AsPlainText 
 Export-PfxCertificate -cert "Cert:\CurrentUser\My\<Certificate Thumbprint>" -FilePath <FilePath>.pfx -Password $password
 
+**Scripts:**
+***
 
 [Create Self assigned certificate.](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Create%20a%20Self-assigned%20Cert/Codesign_self_1_.ps1)
+
 [Convert to PFX script](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Create%20a%20Self-assigned%20Cert/PFX%20convert.ps1)
