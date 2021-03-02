@@ -30,5 +30,5 @@ Start-ADSyncSyncCycle -PolicyType Delta`
 10. The total process of accessing and mounting an MSIX image from a storage repo must be less than 400ms. For Windows Virtual Desktop, its recommended that the storage resides in the same region as the session hosts.
 
 11. (WVD) MSIX app attach uses MSIX images stored on a file share must have the following configured: 
-•	all VMs computer/system accounts in the host pool must have access to the share via group.
-•	The share should be located as close as possible to the session host (same region, same resource group) 
+* all VMs computer/system accounts in the host pool must have access to the share via group.
+* The share should be located as close as possible to the session host (same region, same resource group) 
