@@ -19,10 +19,10 @@
 8. Problems with Azure Files?  troubleshooting document available [Here](https://aka.ms/addsStepByStep). 
 9. Syncing the Session Host group to Azure AD. Stefan Georgiev has a useful script that will help speed things along. [Force Sync](https://github.com/stgeorgi/msixappattach/tree/master/force%20AD%20DS%20to%20Azure%20AD%20sync)
 
-`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
-`Find-PackageProvider -Name "Nuget" -AllVersions`
-`Install-PackageProvider -Name "Nuget"`
-`Import-Module –Name "C:\Program Files\Microsoft Azure AD Sync\Bin\ADSync" -Verbose`
-`get-module`
-`get-command -module adsync`
-`Start-ADSyncSyncCycle -PolicyType Delta`
+`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+Find-PackageProvider -Name "Nuget" -AllVersions
+Install-PackageProvider -Name "Nuget"
+Import-Module –Name "C:\Program Files\Microsoft Azure AD Sync\Bin\ADSync" -Verbose
+get-module
+get-command -module adsync
+Start-ADSyncSyncCycle -PolicyType Delta`
