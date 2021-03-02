@@ -4,7 +4,7 @@ Error | Description
 0x8bad0003  | Target VHD(x) or CIM file is too small to fit the expanded MSIX package. Increase the size of the VHD(x) or CIM file. 
 0x8007007b  | Bad input parameter. The destination folder does not exist. 
  0x8bad0001 | Bad input parameter. Source MSIX package cannot be found. 
-	    | 0x8bad0071 	MSIXMGR must be run in an elevated mode as it must have the permissions to apply ACLs. 
+0x8bad0071  | MSIXMGR must be run in an elevated mode as it must have the permissions to apply ACLs. 
 0x800B010A  | The certificate used to repackage/compile the application is not present on the session host or its not in Trusted People  
 0x80070522  | MSIXMGR must be run in an elevated mode as it must have the permissions to apply ACLs 
 0x80070050  | Creating the VHD(X) file  c:\temp\<PackageName>.vhdx failed with HRESULT 0x80070050The destination file already exists. 
