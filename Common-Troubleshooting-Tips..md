@@ -15,5 +15,5 @@
 4. Always check Event viewer - this usually helps identify the root cause quickly. 
 5. If you get a disk error, this is usually due to the MSIX image (VHD/VHDX) already being attached (mounted).
 6. IF CIMFS MSIX images do not work (application error), try using VHD/VHDX.
-7. Use Windows 10 Build 2004 onwards to use MSIX app attach.
+7. Use Windows 10 Build 2004 onwards to use MSIX app attach. [General release](https://ryanmangansitblog.com/2021/01/29/understanding-whats-general-release-and-whats-supported-for-msix-and-msix-app-attach/)
 8. Problems with Azure Files?  troubleshooting document available [Here](https://aka.ms/addsStepByStep).  
