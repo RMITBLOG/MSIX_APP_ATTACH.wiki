@@ -1,4 +1,6 @@
 
+Here are a few error codes from the MSIXMGR tool. This will help you diagnose some of the problems you may face.
+
 Error | Description
 ------------- | -------------
 0x8bad0003  | Target VHD(x) or CIM file is too small to fit the expanded MSIX package. Increase the size of the VHD(x) or CIM file. 
