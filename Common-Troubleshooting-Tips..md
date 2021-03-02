@@ -26,3 +26,5 @@ Import-Module –Name "C:\Program Files\Microsoft Azure AD Sync\Bin\ADSync" -Ver
 get-module
 get-command -module adsync
 Start-ADSyncSyncCycle -PolicyType Delta`
+
+10. The total process of accessing and mounting an MSIX image from a storage repo must be less than 400ms. For Windows Virtual Desktop, its recommended that the storage resides in the same region as the session hosts.
