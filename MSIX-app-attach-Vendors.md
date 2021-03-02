@@ -13,6 +13,10 @@ appCURE Studio, built upon appCURE’s process, has the capability to create the
 * Test and reporting
 * Automation
 
+
+***
+AppCURE's Partnerships and Intergrations
+
 * [Microsoft third-party installers](https://docs.microsoft.com/en-us/windows/msix/desktop/desktop-to-uwp-third-party-installer#appcure)
 * [WVD Integration Partner](https://docs.microsoft.com/en-us/azure/virtual-desktop/partners#ssh2)
 * [MSIX Partner](https://docs.microsoft.com/en-us/windows/msix/partners)
