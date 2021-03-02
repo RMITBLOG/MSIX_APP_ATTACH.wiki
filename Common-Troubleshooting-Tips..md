@@ -16,4 +16,13 @@
 5. If you get a disk error, this is usually due to the MSIX image (VHD/VHDX) already being attached (mounted).
 6. IF CIMFS MSIX images do not work (application error), try using VHD/VHDX.
 7. Use Windows 10 Build 2004 onwards to use MSIX app attach. [General release](https://ryanmangansitblog.com/2021/01/29/understanding-whats-general-release-and-whats-supported-for-msix-and-msix-app-attach/)
-8. Problems with Azure Files?  troubleshooting document available [Here](https://aka.ms/addsStepByStep).  
+8. Problems with Azure Files?  troubleshooting document available [Here](https://aka.ms/addsStepByStep). 
+9. Syncing the Session Host group to Azure AD. Stefan Georgiev has a useful script that will help speed things along. [Force Sync](https://github.com/stgeorgi/msixappattach/tree/master/force%20AD%20DS%20to%20Azure%20AD%20sync)
+
+`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
+`Find-PackageProvider -Name "Nuget" -AllVersions`
+`Install-PackageProvider -Name "Nuget"`
+`Import-Module –Name "C:\Program Files\Microsoft Azure AD Sync\Bin\ADSync" -Verbose`
+`get-module`
+`get-command -module adsync`
+`Start-ADSyncSyncCycle -PolicyType Delta`
