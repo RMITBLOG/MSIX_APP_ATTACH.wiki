@@ -11,7 +11,7 @@ appCURE Studio, built upon appCURE’s process, has the capability to create the
 * MSIX image Smoke Testing
 * WVD MSIX app-attach and APP Volumes 4
 * Test and reporting
-* packing Automation
+* Packaging Automation
 
 
 ***
