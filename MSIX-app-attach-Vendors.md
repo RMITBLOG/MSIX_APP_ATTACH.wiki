@@ -13,9 +13,9 @@ WVD MSIX app-attach and APP Volumes 4
 Test and reporting
 Automation
 
-[Microsoft third-party installers](https://docs.microsoft.com/en-us/windows/msix/desktop/desktop-to-uwp-third-party-installer#appcure)
-[WVD Integration Partner](https://docs.microsoft.com/en-us/azure/virtual-desktop/partners#ssh2)
-[MSIX Partner](https://docs.microsoft.com/en-us/windows/msix/partners)
+* [Microsoft third-party installers](https://docs.microsoft.com/en-us/windows/msix/desktop/desktop-to-uwp-third-party-installer#appcure)
+* [WVD Integration Partner](https://docs.microsoft.com/en-us/azure/virtual-desktop/partners#ssh2)
+* [MSIX Partner](https://docs.microsoft.com/en-us/windows/msix/partners)
 
 [Appventix](https://appventix.com/)
 With AppVentiX
