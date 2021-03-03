@@ -9,7 +9,7 @@ appCURE Studio, built upon appCURE’s process, has the capability to create the
 * Certification Creation and Management
 * VHD/VHDX to CIMFS conversion
 * MSIX image Smoke Testing
-* WVD MSIX app-attach and APP Volumes 4
+* WVD MSIX app-attach and App Volumes 4
 * Test and reporting
 * Packaging Automation
 
