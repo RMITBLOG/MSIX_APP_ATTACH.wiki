@@ -13,7 +13,7 @@ $Output = "C:\temp\MyDevCert2.PFX"
 $password = "test1"
 
 
-[MSIXAA Certificate install](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Install%20Certs%20to%20WVD%20Session%20Hosts/MSIXAA_Cert_Install.ps1)
+Download the script here: [MSIXAA Certificate install](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Install%20Certs%20to%20WVD%20Session%20Hosts/MSIXAA_Cert_Install.ps1)
 
 Deploy using [Custom Script Extension for Windows](https://docs.microsoft.com/en-us/azure/virtual-machines/extensions/custom-script-windows)
 
