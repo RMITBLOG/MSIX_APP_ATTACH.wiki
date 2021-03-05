@@ -31,4 +31,4 @@ Set-AzVMCustomScriptExtension -ResourceGroupName <resourceGroupName> `
 
 **
 
-[Download Script to run Custom Execution Script on Multiple VMs](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Install%20Certs%20to%20WVD%20Session%20Hosts/MultiVM-SEC.ps1)
+[Download Script to run Custom Execution Script on Multiple Session Host VMs](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Install%20Certs%20to%20WVD%20Session%20Hosts/MultiVM-SEC.ps1)
