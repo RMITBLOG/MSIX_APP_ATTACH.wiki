@@ -18,3 +18,13 @@ Download the script here: [MSIXAA Certificate install](https://github.com/RMITBL
 Deploy using [Custom Script Extension for Windows](https://docs.microsoft.com/en-us/azure/virtual-machines/extensions/custom-script-windows)
 
 
+***
+
+Using Powershell, you can script the deployment across multiple hosts
+
+Set-AzVMCustomScriptExtension -ResourceGroupName <resourceGroupName> `
+    -VMName <vmName> `
+    -Location myLocation `
+    -FileUri <fileUrl> `
+    -Run 'myScript.ps1' `
+    -Name DemoScriptExtension
