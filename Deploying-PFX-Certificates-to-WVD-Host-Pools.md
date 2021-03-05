@@ -8,9 +8,9 @@ Requirements:
 3. Upload the cert and copy the URL.
 4. Enter the required details for the script
 
-* $Certpath = "https://xxxxx.blob.core.windows.net/cert/MyDevCert2.pfx"
-* $Output = "C:\temp\MyDevCert2.PFX"
-* $password = "test1"
+* $Certpath = "https://xxxxx.blob.core.windows.net/cert/MyDevCert2.pfx" # - blob absolute path
+* $Output = "C:\temp\MyDevCert2.PFX" # - Output path and name
+* $password = "test1" # PFX Password
 
 
 Download the script here: [MSIXAA Certificate install](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Install%20Certs%20to%20WVD%20Session%20Hosts/MSIXAA_Cert_Install.ps1)
