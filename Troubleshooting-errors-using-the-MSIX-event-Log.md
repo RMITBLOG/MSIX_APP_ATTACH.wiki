@@ -17,6 +17,12 @@ As shown in the screenshot below, you can see the application registration time.
 
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/Using%20the%20Eventlog.jpg)
 
+
+##Quick Demo
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/Demo%20of%20event%20log%20tool.gif)
+
+
 ## Application Download 
 
 You can access the application here: [ViewMSIXLogs.exe](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20logs.exe)
