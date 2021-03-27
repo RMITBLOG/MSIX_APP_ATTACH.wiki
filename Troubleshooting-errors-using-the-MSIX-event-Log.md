@@ -1,0 +1,16 @@
+# MSIX and MSIX App attach Event log troubleshooting
+
+To simplify the troubleshooting process for MSIX and MSIX App attach. I created a tool that shows the event logs as well as allows you to export and clear.
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20Logs.jpg)
+
+The tool should be run as an admin when clearing event logs. 
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20Logs.jpg)
+
+Reviewing the event logs allows you to understand why an MSIX package or an MSIX image (with packages contained) fails to install, run, stage, register. 
+You can also see the total time of registration to get an idea of how long applications take to register for a specific user. 
+
+## Application Download 
+
+You can access the application here: [ViewMSIXLogs.exe](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20logs.exe)
