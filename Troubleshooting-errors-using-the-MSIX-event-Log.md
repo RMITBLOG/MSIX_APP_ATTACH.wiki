@@ -11,6 +11,12 @@ The tool should be run as an admin when clearing event logs.
 Reviewing the event logs allows you to understand why an MSIX package or an MSIX image (with packages contained) fails to install, run, stage, register. 
 You can also see the total time of registration to get an idea of how long applications take to register for a specific user. 
 
+## Using the event log
+
+As shown in the screenshot below, you can see the application registration time. This is one of the useful features of using the event log. you can see how log each application takes to register for the user. 
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/Using%20the%20Eventlog.jpg)
+
 ## Application Download 
 
 You can access the application here: [ViewMSIXLogs.exe](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20logs.exe)
