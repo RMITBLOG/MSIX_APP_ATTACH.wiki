@@ -2,7 +2,7 @@
 
 To simplify the troubleshooting process for MSIX and MSIX App attach. I created a tool that shows the event logs as well as allows you to export and clear.
 
-![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20Logs.jpg)
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/updated%20app%20image.jpg)
 
 The tool should be run as an admin when clearing event logs. 
 
