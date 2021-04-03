@@ -1,6 +1,6 @@
 # Adding an MSIX package to a Host Pool within Windows Virtual Desktop
 
-To add an MSIX package to a Windows Virtual Desktop Host pool you need to ensure the following is completed as a prerequisite
+To add an MSIX package to a Windows Virtual Desktop Host pool you need to ensure the all the prerequisites have been completed and checked. 
 
 ## Pre-reqs
 
