@@ -26,3 +26,10 @@ As shown in the screenshot below, you can see the application registration time.
 ## Application Download 
 
 You can access the application here: [ViewMSIXLogs.exe](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20logs.exe)
+
+## Update 03/04/2021 - Added MSIX App Attach for WVD Event log to the tooling
+
+
+Added the feature of reviewing MSIX app attach logs for Windows Virtual Desktop. 
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20logs.exe.md5)
