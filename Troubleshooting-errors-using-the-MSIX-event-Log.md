@@ -32,4 +32,5 @@ You can access the application here: [ViewMSIXLogs.exe](https://github.com/RMITB
 
 Added the feature of reviewing MSIX app attach logs for Windows Virtual Desktop. 
 
-![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/View%20MSIX%20logs.exe.md5)
+
+![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20Event%20Log%20tool/MSIXAPPATTACHLOG.jpg)
