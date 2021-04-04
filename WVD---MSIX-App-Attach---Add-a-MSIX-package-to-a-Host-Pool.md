@@ -27,8 +27,8 @@ Step two, Select the MSIX package, provide a display name, choose a registration
 
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/Wiki%20images/Add%20a%20MSIX%20package/addaMSIXpackage2.jpg)
 
-1. To get this far, your MISX image path is correct. Check you have entered the correct absolute path.
-2. Select the required MISX Package
+1. To get this far, your MSIX image path is correct. Check you have entered the correct absolute path.
+2. Select the required MSIX Package
 3. Choose the registration type, on-demand or logon blocking.
 4. Choose the state, inactive or active. 
 
