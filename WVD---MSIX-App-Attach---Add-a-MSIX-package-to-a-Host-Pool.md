@@ -36,8 +36,8 @@ Once complete click add.
 
 ### ## Registration type info:
 
-* On-demand registration postpones the full registration of the MSIX application until the user starts the application. This is the registration type we recommend you use.
-* Log on blocking only registers while the user is signing in. We don't recommend this type because it can lead to longer sign-in times for users.
+* On-demand registration postpones the full registration of the MSIX application until the user starts the application. This is the registration type i recommend you use.
+* Log on blocking only registers while the user is signing in. I don't recommend this type because it can lead to longer sign-in times for users.
 
 ### State info:
 
