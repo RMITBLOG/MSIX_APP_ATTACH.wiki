@@ -13,6 +13,6 @@ You can add exclusions to windows security using the following [guide](https://s
 
 To add an exclusion in PowerShell for Windows Defender the following:
 
-`Set-MpPreference -ExclusionPath PATH\TO\FOLDER`
+`Set-MpPreference -ExclusionPath PATH\TO\FOLDER (\\storageaccount.file.core.windows.net\sharename)`
 
-`Set-MpPreference -ExclusionExtension EXTENSION`
+`Set-MpPreference -ExclusionExtension EXTENSION (.CIM/.VHD/.VHDX)`
