@@ -12,3 +12,7 @@ Get-Item -path HKLM:\SOFTWARE\Microsoft\RDInfraAgent\MSIXAppAttach
 
 Set-Itemproperty -path 'HKLM:\SOFTWARE\Microsoft\RDInfraAgent\MSIXAppAttach' -Name 'PackageListCheckIntervalMinutes' -value '00000001'
 
+**Or if the key does not exist
+
+New-Item -Path 'HKLM:\SOFTWARE\Microsoft\RDInfraAgent' -Name MSIXAppAttach –Force
+New-Itemproperty -path 'HKLM:\SOFTWARE\Microsoft\RDInfraAgent\MSIXAppAttach' -Name 'PackageListCheckIntervalMinutes' -value '00000001'
