@@ -4,7 +4,7 @@ The First step is to download the MSIXACCT and install it on your desktop.
 
 Ensure you are using Windows 10 version 20H2.
 
-[MSIXAACT Download](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/MSIXaaCT.msi)
+[MSIXAACT Download](https://github.com/RMITBLOG/MSIX_APP_ATTACH/releases/download/2.1/MSIXAA_27052021.msi)
 
 Ensure that the install path is c:\MSIXAACT
 
