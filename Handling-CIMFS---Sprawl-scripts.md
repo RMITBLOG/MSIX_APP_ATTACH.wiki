@@ -2,9 +2,9 @@
 Updated: use the Provided PowerShell Module: https://github.com/RMITBLOG/MSIX_APP_ATTACH/tree/master/Cim%20Sprawl%20PowerShell%20Module 
 
 `Move-CimFiles
-			  -DestinationDirectory "C:\Users\dev01\Desktop\testing\out"`
-			  -SourceDirectory "C:\Users\dev01\Desktop\testing"`
-			  -TimeToleranceSeconds "4"`
+	  -DestinationDirectory "C:\Users\dev01\Desktop\testing\out"`
+	  -SourceDirectory "C:\Users\dev01\Desktop\testing"`
+	  -TimeToleranceSeconds "4"`
 
 
 
