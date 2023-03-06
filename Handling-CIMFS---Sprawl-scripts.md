@@ -4,7 +4,7 @@ Updated: use the Provided PowerShell Module: https://github.com/RMITBLOG/MSIX_AP
 `Move-CimFiles
 	  -DestinationDirectory "C:\Users\dev01\Desktop\testing\out"`
 	  -SourceDirectory "C:\Users\dev01\Desktop\testing"`
-	  -TimeToleranceSeconds "4"
+	  -TimeToleranceSeconds "4"`
 
 
 
