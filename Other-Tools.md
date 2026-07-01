@@ -8,9 +8,11 @@ _"Please note that currently, you can only create CIMFS (cim) images using Build
 
 ***
 
-MSIX Hero - Open-source tool [find out more](https://msixhero.net/)
+EtherApps Forge 
 
-MSIX Hero is a free open-source tool you can use to create VHD MSIX images for MSIX app attach. The tool also spits out Powershell scripts so you can test once the MSIX image is created.
+Legacy apps, modern app capture and packaging into MSIX.
+
+[EtherApps Forge ](https://efficientether.co.uk/products/etherapps-forge)
 
 ***
 
