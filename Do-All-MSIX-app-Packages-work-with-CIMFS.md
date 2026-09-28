@@ -10,7 +10,7 @@ I have created a quick video to show the application working when running native
 
 I used EtherApps Forge for smoke testing the App attach packages. 
 
-Read more on EtherApps Forge here: [EtherApps Forge](https://www.etherapps.ai)
+Read more on EtherApps Forge here: [EtherApps Forge](https://www.efficientether.co.uk)
 
 ![](https://github.com/RMITBLOG/MSIX_APP_ATTACH/blob/master/MSIX%20App%20attach%20Community%20Tooling/Images/CIMFS%20fail.gif?raw=true)
 ***

@@ -12,7 +12,7 @@ EtherApps Forge
 
 Legacy apps, modern app capture and packaging into MSIX.
 
-[EtherApps Forge ](https://efficientether.co.uk/products/etherapps-forge)
+[EtherApps Forge](https://www.efficientether.co.uk)
 
 ***
 
